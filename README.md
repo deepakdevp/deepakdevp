@@ -1,5 +1,5 @@
 <h1 align="center">Deepak Dev Panwar</h1>
-<h3 align="center">Software Engineer | AI/ML Integration</h3>
+<h3 align="center">Senior Software Engineer at Rakuten | Tokyo, Japan</h3>
 
 <p align="center">
   <a href="https://www.deepakdevp.dev/"><img src="https://img.shields.io/badge/Portfolio-deepakdevp.dev-cyan?style=flat-square&logo=vercel"></a>
@@ -10,7 +10,7 @@
 
 ---
 
-Software Engineer with 5+ years owning end-to-end product delivery for B2B marketplaces (400K+ products, 50K+ hospitals). Leading a 5-engineer squad across React/TypeScript frontends, Python/Node.js microservices, and AI adoption. Shipped: design system adopted by 12 teams, SSO serving 8+ platforms, fintech microservices automating 80% of invoicing, and agentic workflows that cut vendor onboarding 90%.
+Senior Software Engineer at Rakuten in Tokyo, working on the merchant side of Rakuten Ichiba, one of Japan's largest online marketplaces. 6+ years owning end-to-end product delivery across marketplaces and AI products. Previously at Medikabazaar (B2B healthcare marketplace, 400K+ products, 50K+ hospitals): led a 5-engineer squad across React/TypeScript frontends, Python/Node.js microservices, and AI adoption, and shipped a design system adopted by 12 teams, SSO serving 8+ platforms, fintech microservices automating 80% of invoicing, and agentic workflows that cut vendor onboarding 90%.
 
 ---
 
@@ -61,17 +61,23 @@ Focus areas: backend reliability, distributed systems correctness, and embedding
 
 ## Experience
 
-### SDE 2 &mdash; [Medikabazaar](https://www.medikabazaar.com/) (Healthcare) <sub>Apr 2022 &ndash; Present</sub>
+### Senior Software Engineer &mdash; [Rakuten](https://global.rakuten.com/corp/) (E-commerce) <sub>2026 &ndash; Present &middot; Tokyo, Japan</sub>
+
+*Rakuten Ichiba &mdash; one of Japan's largest online marketplaces*
+
+- Merchant-side engineering for Rakuten Ichiba
+
+### SDE 2 &mdash; [Medikabazaar](https://www.medikabazaar.com/) (Healthcare) <sub>Apr 2022 &ndash; 2026 &middot; India</sub>
 
 *India's largest B2B healthcare procurement marketplace &mdash; 400K+ medical products, 50K+ hospitals, 13K+ suppliers (Series D)*
 
 - Designed centralized User Access Management with SSO/OpenID Connect serving 8+ platforms; reduced login tickets by 40%
 - Led MBARC marketplace development (4-engineer team): React/Django web suite + 2 Ionic mobile apps with offline-first architecture; 90% field adoption
-- Leading company-wide AI adoption: LLM integration standards (OpenAI, Claude API, Gemini), RAG patterns, MCP server design, agentic workflow guidelines; adopted across 5+ product teams
+- Led company-wide AI adoption: LLM integration standards (OpenAI, Claude API, Gemini), RAG patterns, MCP server design, agentic workflow guidelines; adopted across 5+ product teams
 - Built agentic document validation pipeline for vendor onboarding: AI agent autonomously verifies documents; reduced onboarding time by 90%
 - Built internal RAG system over product specs and supplier FAQs; reduced CS ticket resolution time by 40%
 - Built fintech microservices (AP, Invoicing, Payment Workflows); automated 80% of manual invoicing
-- Leading 5-engineer squad: system architecture, code reviews, mentoring, CTO office collaboration
+- Led a 5-engineer squad: system architecture, code reviews, mentoring, CTO office collaboration
 - Architected React Design System as NPM package with Storybook/Chromatic; adopted by 12 teams, cutting frontend dev cycles by 50%
 - Built CI/CD pipelines via Jenkins on AWS; production monitoring with New Relic APM
 
@@ -158,4 +164,4 @@ Focus areas: backend reliability, distributed systems correctness, and embedding
   <img src="https://komarev.com/ghpvc/?username=deepakdevp&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
-<p align="center"><i>India, open to Japan relocation</i></p>
+<p align="center"><i>Based in Tokyo, Japan</i></p>
