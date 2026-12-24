@@ -61,13 +61,13 @@ Focus areas: backend reliability, distributed systems correctness, and embedding
 
 ## Experience
 
-### Senior Software Engineer &mdash; [Rakuten](https://global.rakuten.com/corp/) (E-commerce) <sub>2026 &ndash; Present &middot; Tokyo, Japan</sub>
+### Senior Software Engineer &mdash; [Rakuten](https://global.rakuten.com/corp/) (E-commerce) <sub>Jun 2026 &ndash; Present &middot; Tokyo, Japan</sub>
 
 *Rakuten Ichiba &mdash; one of Japan's largest online marketplaces*
 
 - Merchant-side engineering for Rakuten Ichiba
 
-### SDE 2 &mdash; [Medikabazaar](https://www.medikabazaar.com/) (Healthcare) <sub>Apr 2022 &ndash; 2026 &middot; India</sub>
+### SDE 2 &mdash; [Medikabazaar](https://www.medikabazaar.com/) (Healthcare) <sub>Apr 2022 &ndash; Jun 2026 &middot; India</sub>
 
 *India's largest B2B healthcare procurement marketplace &mdash; 400K+ medical products, 50K+ hospitals, 13K+ suppliers (Series D)*
 
